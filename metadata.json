@@ -1,0 +1,6 @@
+{
+  "name": "Beyond Korea: Famous Koryo-saram",
+  "description": "An educational archival web app teaching university students about the history of Koryo-saram, famous figures in the Soviet Union, a five-question quiz, and three English expressions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
