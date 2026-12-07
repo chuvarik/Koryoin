@@ -2,21 +2,21 @@
 
 @theme {
   --font-serif: "Playfair Display", Georgia, serif;
-  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: "Source Serif 4", Georgia, serif;
   --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
 }
 
 @layer base {
   html {
     scroll-behavior: smooth;
-    background-color: #f6f0e4;
-    color: #261c18;
-    font-family: var(--font-sans);
+    background-color: #ebe3d3;
+    color: #1c1613;
+    font-family: var(--font-body);
   }
 
   body {
-    background-color: #f6f0e4;
-    color: #261c18;
+    background-color: #ebe3d3;
+    color: #1c1613;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
@@ -27,14 +27,14 @@
 }
 
 .archival-paper {
-  background-color: #f6f0e4;
+  background-color: #ebe3d3;
   background-image:
-    radial-gradient(at 20% 10%, rgba(127, 29, 29, 0.03) 0px, transparent 50%),
-    radial-gradient(at 80% 90%, rgba(92, 75, 67, 0.04) 0px, transparent 50%);
+    radial-gradient(at 15% 5%, rgba(91, 18, 20, 0.04) 0px, transparent 50%),
+    radial-gradient(at 85% 95%, rgba(28, 22, 19, 0.04) 0px, transparent 55%);
 }
 
 .archival-photo {
-  filter: sepia(18%) contrast(1.04) brightness(0.98);
+  filter: sepia(22%) contrast(1.06) brightness(0.95);
 }
 
 .text-balance {
